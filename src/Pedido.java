@@ -1,9 +1,12 @@
 public class Pedido {
+
     private double peso;
 
-    //constructor 
-
-    public Pedido (double Peso ){
+    public Pedido  (double peso) {
         this.peso = peso;
+    }
+
+    public double getPeso() {
+        return peso;
     }
 }
